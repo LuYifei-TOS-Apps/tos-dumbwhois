@@ -1,0 +1,31 @@
+{
+  "id": "dumbwhois",
+  "recipe": "dumbwhois-v1",
+  "version": "1.0.27.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-dumbwhois#readme",
+  "official": "https://github.com/DumbWareio/DumbWhoIs",
+  "platforms": [
+    "x86_64",
+    "aarch64"
+  ],
+  "category": [
+    "Utilities"
+  ],
+  "languages": {
+    "en-us": {
+      "name": "DumbWhoIs",
+      "auth": "DumbWareio contributors",
+      "descript": "Look up public domain, IP and ASN records in a browser.",
+      "important": "Website lookup requests use public external data services. Enter only data you intend to query externally.",
+      "release_note": "Initial TOS package for upstream build 27."
+    },
+    "zh-cn": {
+      "name": "DumbWhoIs",
+      "auth": "DumbWareio 贡献者",
+      "descript": "在浏览器中查询公开的域名、IP 和自治系统编号记录。",
+      "important": "查询会使用外部公共数据服务。请仅输入可发送到外部的数据。",
+      "release_note": "基于上游第 27 次构建的首个 TOS 安装包。"
+    }
+  }
+}
